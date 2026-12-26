@@ -40,8 +40,8 @@ flowchart LR
 
 | Parte | Faz | Não faz |
 |---|---|---|
-| ETL (Python) | Baixa, valida, agrega e grava. Executa as migrações do banco | Atender o site |
-| Previsão (Python) | Calcula perfis e picos e grava o resultado | Chamar LLM |
+| ETL (Python) | Baixa, valida, agrega e grava. Calcula velocidade livre e perfis. Executa as migrações do banco | Atender o site |
+| Previsão (Python) | Calcula os picos previstos e grava o resultado | Chamar LLM |
 | Resumo (Python) | Monta os fatos, chama o Groq, valida e grava | Inventar números |
 | Banco | Ponto de encontro das partes | Guardar os CSVs brutos |
 | API (Java) | Lê o banco e entrega JSON | Chamar o Groq ou alterar dados |
@@ -118,7 +118,7 @@ A tabela `chuva_horaria` daquele projeto dá lugar a `clima_horario` e `previsao
 
 ```text
 observatorio-recife/
-├── etl/                  # Python: coletas, previsão e resumo
+├── etl/                  # Python: coletas, perfis, previsão e resumo
 │   ├── src/observatorio/
 │   │   ├── fontes/       # um módulo por fonte
 │   │   ├── previsao/
