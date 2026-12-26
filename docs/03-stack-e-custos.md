@@ -10,7 +10,7 @@ Limites consultados em 26/12/2026. Planos gratuitos mudam, então confira os lin
 | Previsão | scikit-learn | Simples, conhecido e fácil de avaliar |
 | Banco | PostgreSQL 17 + PostGIS | SQL analítico e associação de pontos a bairros |
 | API | Java 21, Spring Boot 4.1 | Foco do currículo |
-| Acesso a dados | Spring Data JDBC ou `JdbcClient` | A API só lê, e consultas analíticas ficam mais claras em SQL |
+| Acesso a dados | Spring Data JPA e `JdbcClient` | JPA nas buscas simples, com entidades somente leitura. `JdbcClient` nas consultas analíticas, que ficam mais claras em SQL |
 | Documentação da API | springdoc-openapi | Swagger gerado do código |
 | Site | React, TypeScript, Vite, TanStack Query | Já conhecido, com cache de requisições |
 | Mapa | Leaflet + OpenStreetMap | Gratuito, sem chave |
