@@ -16,4 +16,15 @@ public interface TrafegoHorarioRepository extends Repository<TrafegoHorario, Tra
 			""")
 	List<TrafegoHorario> buscarPeriodo(Integer equipamentoId, Instant de, Instant ate);
 
+	/** Primeira e última hora usadas nos perfis, que ignoram horas com menos de 3 intervalos. */
+	@Query("""
+			select min(t.hora) as de, max(t.hora) as ate from TrafegoHorario t
+			where t.equipamentoId = :equipamentoId and t.intervalos >= 3
+			""")
+	Periodo buscarPeriodoDoPerfil(Integer equipamentoId);
+
+	/** Os dois campos são nulos quando não há horas. */
+	record Periodo(Instant de, Instant ate) {
+	}
+
 }

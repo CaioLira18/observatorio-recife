@@ -4,12 +4,14 @@ import com.caio.observa.rio.recife.entity.Equipamento;
 import com.caio.observa.rio.recife.entity.TipoEquipamento;
 import java.util.List;
 import java.util.Optional;
+import org.springframework.data.jpa.repository.EntityGraph;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.Repository;
 
 /** Estende {@link Repository}, e não JpaRepository, para não expor escrita. */
 public interface EquipamentoRepository extends Repository<Equipamento, Integer> {
 
+	@EntityGraph(attributePaths = "bairro")
 	Optional<Equipamento> findById(Integer id);
 
 	/** Filtros nulos são ignorados. O bairro vem junto para evitar uma consulta por ponto. */
