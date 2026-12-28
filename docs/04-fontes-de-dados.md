@@ -99,8 +99,12 @@ Os links de download redirecionam para `ckan-storage-download.app.emprel.gov.br`
 
 **Cuidados**
 
-- Na página de 2025, cada CSV aparece duas vezes com identificadores diferentes. Compare o hash do conteúdo antes de carregar.
-- Os arquivos de 2025 não foram abertos. Confira se o formato é o mesmo.
+- Na página de 2025, 11 dos 24 CSVs aparecem duas vezes com identificadores diferentes e conteúdo idêntico. O ETL compara o hash antes de carregar.
+- Os arquivos de 2025 variam. O ETL trata estes casos:
+  - Fotossensores não têm a coluna `ano`, usam códigos como `FC004REC` (`FC004` na lista) e intervalos como `0-15`.
+  - Lombadas de janeiro têm a coluna `hour` no lugar de `hora`.
+  - Em lombadas de janeiro, março, abril e julho, `qtd_91a100km` vem vazia no mês todo e conta como zero. Nos meses completos, essa faixa tem algumas centenas de veículos entre milhões.
+  - **Lombadas de maio não são carregadas.** O arquivo tem colunas deslocadas, mês `03` com datas de maio e não traz as duas faixas mais altas. Se a CTTU corrigir, a nova versão entra sozinha.
 - O equipamento mede em um ponto com fiscalização, onde o motorista já reduz. A velocidade ali não representa a via inteira.
 - Cerca de 1,8% das combinações de equipamento e hora de janeiro tinham menos de 4 intervalos.
 
@@ -118,7 +122,9 @@ https://dados.recife.pe.gov.br/dataset/9acffb30-ed06-4b16-84ff-710478f18760/reso
 
 Colunas úteis: `identificacao_equipamento`, `local_instalacao`, `sentido_fiscalizacao`, `latitude`, `longitude`, `faixas_fiscalizadas` e `velocidade_fiscalizada`.
 
-Alguns endereços têm letras acentuadas corrompidas na origem, como `JOS ESTELITA`. Corrija com uma pequena tabela manual.
+Alguns endereços têm letras acentuadas corrompidas na origem, como `JOS ESTELITA`. O texto estava em cp850 e foi lido como cp1252, então o ETL desfaz a troca sem tabela manual.
+
+O `FC042` aparece duas vezes, uma por sentido. Três equipamentos têm dois limites (`40 km/h e 60 Km/h`), e o `limite_kmh` deles fica nulo.
 
 ## 3. INMET ✅ / 🟡
 

@@ -54,7 +54,7 @@ O Spring Boot 4.1 [exige Java 17 ou mais novo](https://docs.spring.io/spring-boo
 | TomTom | 10 corredores, cache de 30 min: 10 × 48 × 31 | 14.880 de 20 mil por mês |
 | Banco | 32,4 mil linhas por mês × 19 meses × 92 bytes | Cerca de 57 MB, mais os fotossensores de 2025 |
 
-A conta do banco cobre só as lombadas, de janeiro de 2025 a julho de 2026. As 32,4 mil linhas vêm do arquivo real de janeiro de 2026, com 46 equipamentos, e supõem que os outros meses sejam parecidos. Os 92 bytes por linha, com índices, foram medidos no PostgreSQL 16 com dados de teste. Sobra bastante espaço no limite de 1 GB.
+A conta do banco cobre só as lombadas, de janeiro de 2025 a julho de 2026. As 32,4 mil linhas vêm do arquivo real de janeiro de 2026, com 46 equipamentos, e supõem que os outros meses sejam parecidos. Os 92 bytes por linha, com índices, foram medidos no PostgreSQL 16 com dados de teste. Na carga completa de teste, com fotossensores e PostgreSQL 17, `trafego_horario` ficou com 856 mil linhas e 76 MB. Sobra bastante espaço no limite de 1 GB.
 
 ## Cuidados
 

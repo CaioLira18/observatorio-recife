@@ -19,7 +19,7 @@ Faça antes de escrever qualquer código definitivo. Um caderno Jupyter basta.
 
 - [x] Baixar um CSV de velocidade e conferir separador, codificação e datas.
 - [x] Baixar a lista de equipamentos e cruzar os códigos com o CSV: 46 de 46.
-- [ ] Conferir se os arquivos de 2025 têm o mesmo formato.
+- [x] Conferir se os arquivos de 2025 têm o mesmo formato. Não têm: veja [Fontes de dados](04-fontes-de-dados.md).
 - [ ] Baixar o ZIP do INMET, confirmar a estação do Recife, o fuso e as falhas de medição.
 - [ ] Contar as horas com chuva em 2025 e 2026.
 - [ ] Criar as chaves do Groq e do OpenWeather e fazer uma chamada em cada.
@@ -33,7 +33,7 @@ Faça antes de escrever qualquer código definitivo. Um caderno Jupyter basta.
 ## Fase 1: dados históricos (G)
 
 - [ ] Criar o repositório com a base do `painel-recife`.
-- [ ] Escrever as migrações do [modelo de dados](05-modelo-de-dados.md).
+- [x] Escrever as migrações do [modelo de dados](05-modelo-de-dados.md).
 - [ ] Carregar trânsito e INMET de 2025 e 2026.
 - [ ] Calcular velocidade livre e perfis.
 - [ ] Testar com arquivos pequenos: coluna faltando, arquivo repetido e hora incompleta.
