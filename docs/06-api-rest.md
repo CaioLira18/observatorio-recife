@@ -74,6 +74,22 @@ O verificador do Render usa `/actuator/health/liveness`, que não consulta o ban
 
 Pontos sem localização vêm com `latitude` e `longitude` nulas e não entram no mapa.
 
+### `GET /equipamentos/{id}`
+
+```json
+{
+  "id": 12,
+  "codigo": "EXEMPLO-012",
+  "tipo": "lombada",
+  "endereco": "Avenida de exemplo, 100",
+  "bairro": { "id": 7, "nome": "Boa Viagem" },
+  "latitude": -8.12,
+  "longitude": -34.9,
+  "limiteKmh": 60,
+  "velocidadeLivre": 48.0
+}
+```
+
 ### `GET /equipamentos/{id}/perfil`
 
 | Parâmetro | Tipo | Padrão |
@@ -93,6 +109,10 @@ Pontos sem localização vêm com `latitude` e `longitude` nulas e não entram n
   ]
 }
 ```
+
+- Sem `tipoDia`, vale o dia atual no Recife, e feriado conta como `dom_feriado`. O cache cai para 10 minutos, porque a resposta muda à meia-noite.
+- `amostraPequena` é verdadeira com menos de 10 horas observadas. É um ponto de partida do projeto.
+- Horas sem observação não aparecem em `horas`. `periodo` é nulo quando o ponto não tem dados.
 
 ### `GET /equipamentos/{id}/historico`
 

@@ -13,6 +13,7 @@ import com.caio.observa.rio.recife.entity.Bairro;
 import com.caio.observa.rio.recife.entity.Equipamento;
 import com.caio.observa.rio.recife.entity.TipoEquipamento;
 import com.caio.observa.rio.recife.repository.EquipamentoRepository;
+import com.caio.observa.rio.recife.service.PerfilService;
 import java.util.List;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -29,6 +30,9 @@ class EquipamentoControllerTests {
 
 	@MockitoBean
 	private EquipamentoRepository equipamentos;
+
+	@MockitoBean
+	private PerfilService perfis;
 
 	@Test
 	void listaComFiltros() throws Exception {
