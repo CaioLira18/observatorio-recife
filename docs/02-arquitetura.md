@@ -125,8 +125,8 @@ observatorio-recife/
 │   │   ├── resumo/
 │   │   └── sql/          # migrações
 │   └── tests/
-├── api/                  # Java: Spring Boot
-├── web/                  # React + TypeScript
+├── recife/               # Java: API Spring Boot
+├── frontend/             # React + TypeScript
 ├── docs/
 ├── .github/workflows/
 ├── docker-compose.yml

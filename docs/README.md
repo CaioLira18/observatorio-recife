@@ -2,7 +2,7 @@
 
 Plataforma web que cruza dados abertos de trânsito e clima para responder a uma pergunta que todo recifense já fez: **quanto a chuva piora o trânsito, onde e em que horário?**
 
-> **Situação:** só documentação. Nenhum código deste projeto foi escrito ainda. Pesquisa de fontes e planos gratuitos feita em 26/12/2026, com download e conferência de um mês real de dados da CTTU.
+> **Situação em 28/12/2026:** o histórico de trânsito da CTTU está no banco, e a API já tem os endpoints de equipamentos e de perfil. Faltam a chuva, os perfis calculados e o site. Pesquisa de fontes e planos gratuitos feita em 26/12/2026, com download e conferência de um mês real de dados da CTTU.
 
 ## Em um minuto
 

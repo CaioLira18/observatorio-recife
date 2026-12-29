@@ -9,7 +9,7 @@ Limites consultados em 26/12/2026. Planos gratuitos mudam, então confira os lin
 | ETL | Python 3.13, uv, pandas, psycopg | Bom para CSV grande e já usado no `painel-recife` |
 | Previsão | scikit-learn | Simples, conhecido e fácil de avaliar |
 | Banco | PostgreSQL 17 + PostGIS | SQL analítico e associação de pontos a bairros |
-| API | Java 21, Spring Boot 4.1 | Foco do currículo |
+| API | Java 21, Spring Boot 4.2 | Foco do currículo |
 | Acesso a dados | Spring Data JPA e `JdbcClient` | JPA nas buscas simples, com entidades somente leitura. `JdbcClient` nas consultas analíticas, que ficam mais claras em SQL |
 | Documentação da API | springdoc-openapi | Swagger gerado do código |
 | Site | React, TypeScript, Vite, TanStack Query | Já conhecido, com cache de requisições |
@@ -71,7 +71,7 @@ A conta do banco cobre só as lombadas, de janeiro de 2025 a julho de 2026. As 3
 | Variável | Onde | Uso |
 |---|---|---|
 | `DATABASE_URL_ETL` | GitHub Actions | Usuário de escrita |
-| `DATABASE_URL_API` | Render | Usuário somente leitura |
+| `DB_URL`, `DB_USER`, `DB_PASSWORD` | Render | Usuário somente leitura. A URL usa o formato JDBC |
 | `GROQ_API_KEY` | GitHub Actions | Resumo diário |
 | `IA_BASE_URL`, `IA_MODELO` | GitHub Actions | Troca de provedor ou modelo sem mexer no código |
 | `OPENWEATHER_API_KEY` | GitHub Actions | Clima atual e ar |
