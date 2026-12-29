@@ -29,6 +29,7 @@ Tudo cabe em planos gratuitos.
 | [08 - Roteiro](08-roteiro.md) | Fases de implementação e critério de pronto de cada uma |
 | [09 - Regras de commits](09-commits.md) | Formato, tipos, escopos e exemplos de mensagens de commit |
 | [10 - Regras de branches](10-branches.md) | Nomes, criação, atualização, pull requests e hotfix |
+| [11 - Registro de decisões](11-decisoes.md) | O que foi decidido, por que, o que se perde e o que falta decidir |
 
 ## Três pontos para saber antes de começar
 
