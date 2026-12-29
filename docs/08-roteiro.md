@@ -36,14 +36,14 @@ Faça antes de escrever qualquer código definitivo. Um caderno Jupyter basta.
 - [x] Escrever as migrações do [modelo de dados](05-modelo-de-dados.md).
 - [ ] Carregar trânsito e INMET de 2025 e 2026.
 - [ ] Calcular velocidade livre e perfis.
-- [ ] Testar com arquivos pequenos: coluna faltando, arquivo repetido e hora incompleta.
-- [ ] Medir o tamanho do banco.
+- [x] Testar com arquivos pequenos: coluna faltando, arquivo repetido e hora incompleta.
+- [x] Medir o tamanho do banco: 92 MB com todo o trânsito, sem clima nem perfis.
 
 **Pronto quando:** rodar a carga duas vezes der o mesmo número de linhas.
 
 ## Fase 2: API (M)
 
-- [ ] Projeto Spring Boot com usuário de leitura.
+- [x] Projeto Spring Boot com usuário de leitura.
 - [ ] Endpoints de status, equipamentos, perfil, histórico e chuva.
 - [ ] Erros padronizados, limite de requisições, CORS e Swagger.
 - [ ] Testes com Testcontainers.
